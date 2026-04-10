@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Snake</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main class="app">
+      <section class="game-shell" aria-label="Snake game">
+        <header class="game-header">
+          <div>
+            <p class="eyebrow">Classic Game</p>
+            <h1>Snake - Dev by Chujie</h1>
+          </div>
+          <div class="scoreboard" aria-live="polite">
+            <span>Score</span>
+            <strong id="score">0</strong>
+          </div>
+        </header>
+
+        <div class="game-meta">
+          <p id="status">Press Start to play.</p>
+          <div class="actions">
+            <button id="start-button" type="button">Start</button>
+            <button id="pause-button" type="button">Pause</button>
+            <button id="restart-button" type="button">Restart</button>
+          </div>
+        </div>
+
+        <div
+          id="game-board"
+          class="game-board"
+          role="grid"
+          aria-label="Snake board"
+        ></div>
+
+        <div class="controls" aria-label="Directional controls">
+          <button class="control control-up" type="button" data-direction="up">Up</button>
+          <button class="control control-left" type="button" data-direction="left">Left</button>
+          <button class="control control-down" type="button" data-direction="down">Down</button>
+          <button class="control control-right" type="button" data-direction="right">Right</button>
+        </div>
+
+        <p class="hint">
+          Use arrow keys or WASD to move. Press Space or the Pause button to pause.
+        </p>
+      </section>
+    </main>
+
+    <script src="./src/snake-core.js"></script>
+    <script src="./src/snake-app.js"></script>
+  </body>
+</html>
